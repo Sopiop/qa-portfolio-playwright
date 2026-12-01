@@ -1,6 +1,6 @@
 # QA Portfolio – Playwright + TypeScript
 
-![Playwright Tests](https://github.com/<your-github-username>/qa-portfolio-playwright/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/Sopiop/qa-portfolio-playwright/actions/workflows/playwright.yml/badge.svg)
 
 I'm Sopio Pruidze, a Senior QA Engineer with 7 years of experience in fintech/trading, crypto and iGaming products,
 covering manual, API, mobile and automated testing. This repository is a small, self-contained sample of how I structure UI and API test automation.
